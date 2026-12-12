@@ -26,11 +26,11 @@
 - Воркшопы по маркетингу для украинцев, чехов и иностранцев.
 
 ## Ссылки
-- [Сайт на русском](https://DOMAIN.cz/)
-- [Web v češtině](https://DOMAIN.cz/cs/)
-- [Форматы и цены](https://DOMAIN.cz/#formaty)
-- [Кейсы](https://DOMAIN.cz/#keisy)
-- [Вопросы и ответы](https://DOMAIN.cz/#voprosy)
+- [Сайт на русском](https://erohina.github.io/marketingweb/)
+- [Web v češtině](https://erohina.github.io/marketingweb/cs/)
+- [Форматы и цены](https://erohina.github.io/marketingweb/#formaty)
+- [Кейсы](https://erohina.github.io/marketingweb/#keisy)
+- [Вопросы и ответы](https://erohina.github.io/marketingweb/#voprosy)
 
 ## Контакты
 - Email: EMAIL@DOMAIN.cz

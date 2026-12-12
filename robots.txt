@@ -38,4 +38,4 @@ Allow: /
 User-agent: MistralAI-User
 Allow: /
 
-Sitemap: https://DOMAIN.cz/sitemap.xml
+Sitemap: https://erohina.github.io/marketingweb/sitemap.xml

@@ -1,10 +1,12 @@
 САЙТ YULIIA YEROKHINA — что заменить перед публикацией
 
-1. ДОМЕН. Пока домена нет, везде стоит одна заглушка: DOMAIN.cz
+1. ДОМЕН. Пока домена нет, сайт живёт на https://erohina.github.io/marketingweb
+   Этот адрес стоит в ссылках вместо домена.
    Где она: index.html, cs/index.html, llms.txt, sitemap.xml, robots.txt.
-   Когда купите домен, замените DOMAIN.cz на него во всех 5 файлах
+   Когда купите домен, замените https://erohina.github.io/marketingweb на https://вашдомен.cz во всех 5 файлах
    (в любом редакторе: «Найти и заменить во всех файлах»; на Mac/Linux:
-   grep -rl DOMAIN.cz . | xargs sed -i '' 's/DOMAIN.cz/вашдомен.cz/g').
+   «Найти и заменить» по всей папке),
+   и подключите домен в Settings → Pages → Custom domain.
    До этого сайт можно открыть и показывать: заглушка влияет только на SEO-ссылки.
    Почта EMAIL@DOMAIN.cz — отдельная заглушка, замените на свою почту.
 2. EMAIL@DOMAIN.cz, TELEGRAM, INSTAGRAM — ваши контакты.
